@@ -209,6 +209,10 @@ The notebook runs every step, from the sample data to the agent's answers, and i
 - **No evaluation set.** The answers were checked by hand on a few questions; there is no automated test of answer accuracy.
 - **Token use.** A broad question can take 10 tool rounds with a growing context, which uses a large share of a free Groq quota.
 
+## See also
+
+- [inventory-planning-agent](https://github.com/VinayakMokashi/inventory-planning-agent): a reorder-planning agent where code makes the decision and the model explains it, built up in versions, deployed as a FastAPI + Postgres service on Google Cloud Run, and split into three agents that work together over an A2A-style protocol.
+
 ## License
 
 Released under the [MIT License](LICENSE).
